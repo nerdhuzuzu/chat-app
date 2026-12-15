@@ -1,6 +1,10 @@
 # Java Terminal-Based Real-Time Client–Server Chat Application
 
+[![Install / Download ZIP](https://img.shields.io/badge/Install-Download_ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/nerdhuzuzu/chat-app/archive/refs/heads/main.zip)
+
 A multi-client, real-time, two-way command-line chat application built with pure Java TCP Socket Programming (`ServerSocket`, `Socket`, multithreading, `BufferedReader`, `PrintWriter`, `ConcurrentHashMap`).
+
+> **Quick Install:** Click **Install / Download ZIP** above to download `chat-app-main.zip`, extract it, open a terminal in the extracted folder, and follow the [Compilation](#compilation) & [Running the Application](#running-the-application) steps below.
 
 ## Project Structure
 
